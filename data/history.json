@@ -73,5 +73,20 @@
     "statusChangedCount": 9,
     "fetchedAt": "2026-11-07 02:38:05",
     "fileName": "境内企业境外发行证券和上市备案情况表（首次公开发行及全流通）（截至2026年11月6日） .xlsx"
+  },
+  {
+    "periodDate": "2026-11-13",
+    "period": "截至2026年11月13日",
+    "total": 279,
+    "statusCount": {
+      "征求意见": 127,
+      "补充材料": 78,
+      "已接收": 74
+    },
+    "sha256": "3a6e98776ec6e7d260b5bca02a8f94f793a8fc482612c28359fa5a0e8be826b3",
+    "addedCount": 9,
+    "statusChangedCount": 3,
+    "fetchedAt": "2026-11-14 07:09:02",
+    "fileName": "境内企业境外发行证券和上市备案情况表（首次公开发行及全流通）（截至2026年11月13日） .xlsx"
   }
 ]
